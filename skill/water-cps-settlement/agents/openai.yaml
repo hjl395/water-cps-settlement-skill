@@ -1,0 +1,4 @@
+interface:
+  display_name: "水利水电结算合并"
+  short_description: "合并水利水电渠道CPS月度结算表并处理退款和增加项"
+  default_prompt: "Use $water-cps-settlement to merge two monthly CPS settlement tables into one Excel workbook."
